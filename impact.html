@@ -28,7 +28,9 @@
   --body:"Atkinson Hyperlegible", sans-serif;
 }
 
-* { box-sizing:border-box; }
+* {
+  box-sizing:border-box;
+}
 
 body {
   margin:0;
@@ -42,13 +44,17 @@ h1,h2,h3 {
   line-height:1.1;
 }
 
-a { color:inherit; }
+a {
+  color:inherit;
+}
 
 .wrap {
   max-width:1080px;
   margin:0 auto;
   padding:0 1.25rem;
 }
+
+/* HEADER AND NAVIGATION */
 
 header {
   position:sticky;
@@ -116,10 +122,9 @@ nav a[aria-current="page"] {
   padding:.8rem 1.4rem;
   border-radius:999px;
   font-weight:700;
-  border:0;
-  cursor:pointer;
-  font:700 1rem var(--body);
 }
+
+/* PAGE INTRODUCTION */
 
 .pagehead {
   padding:4rem 0 2rem;
@@ -136,50 +141,13 @@ nav a[aria-current="page"] {
   max-width:700px;
 }
 
+/* SECTIONS */
+
 section {
   padding:2rem 0 4rem;
 }
 
-.ways {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:1.2rem;
-}
-
-.way {
-  padding:1.7rem;
-  border-radius:20px;
-  border:2px solid var(--line);
-  background:var(--surface);
-}
-
-.way:nth-child(1) {
-  background:var(--c1);
-  border-color:var(--c1);
-}
-
-.way:nth-child(2) {
-  background:var(--c2);
-  border-color:var(--c2);
-}
-
-.way:nth-child(3) {
-  background:var(--c3);
-  border-color:var(--c3);
-}
-
-.way:nth-child(4) {
-  background:var(--c4);
-  border-color:var(--c4);
-}
-
-.way h2,.way h3 {
-  margin-top:0;
-}
-
-.way p {
-  color:var(--muted);
-}
+/* IMPACT STATISTICS */
 
 .stats {
   display:grid;
@@ -188,19 +156,30 @@ section {
 }
 
 .stat {
-  padding:1.5rem;
+  padding:1.7rem;
   border-radius:20px;
   text-align:center;
-  min-height:150px;
+  min-height:155px;
   display:flex;
   flex-direction:column;
   justify-content:center;
 }
 
-.stat:nth-child(4n+1) { background:var(--c1); }
-.stat:nth-child(4n+2) { background:var(--c2); }
-.stat:nth-child(4n+3) { background:var(--c3); }
-.stat:nth-child(4n+4) { background:var(--c4); }
+.stat:nth-child(4n+1) {
+  background:var(--c1);
+}
+
+.stat:nth-child(4n+2) {
+  background:var(--c2);
+}
+
+.stat:nth-child(4n+3) {
+  background:var(--c3);
+}
+
+.stat:nth-child(4n+4) {
+  background:var(--c4);
+}
 
 .stat strong {
   font-family:var(--head);
@@ -211,8 +190,10 @@ section {
 .stat span {
   color:var(--muted);
   font-weight:700;
-  margin-top:.5rem;
+  margin-top:.6rem;
 }
+
+/* SLIDESHOW */
 
 .slideshow {
   background:var(--surface);
@@ -251,7 +232,7 @@ section {
   color:white;
   border:0;
   border-radius:999px;
-  padding:.7rem 1.4rem;
+  padding:.8rem 1.5rem;
   font:700 1rem var(--body);
   cursor:pointer;
 }
@@ -267,6 +248,20 @@ section {
   outline-offset:3px;
 }
 
+/* THANK YOU SECTION */
+
+.thank-you {
+  padding:1.7rem;
+  border-radius:20px;
+  background:var(--c2);
+}
+
+.thank-you h2 {
+  margin-top:0;
+}
+
+/* FOOTER */
+
 footer {
   padding:2.5rem 0;
   border-top:1px solid var(--line);
@@ -281,6 +276,8 @@ footer .wrap {
   gap:1rem;
 }
 
+/* MOBILE */
+
 @media(max-width:720px) {
   nav {
     width:100%;
@@ -290,10 +287,6 @@ footer .wrap {
   nav ul {
     overflow-x:auto;
     white-space:nowrap;
-  }
-
-  .ways {
-    grid-template-columns:1fr;
   }
 
   .stats {
@@ -340,16 +333,24 @@ footer .wrap {
 
 <main>
 
+<!-- PAGE INTRODUCTION -->
+
 <section class="pagehead">
   <div class="wrap">
+
     <h1>Our Impact</h1>
+
     <p class="lede">
       Every gift, interaction, and act of kindness helps
       build meaningful connections between students and
-      seniors. Here's what we've accomplished together!
+      seniors. Together, we are making a difference in
+      our community!
     </p>
+
   </div>
 </section>
+
+<!-- TOTAL IMPACT -->
 
 <section>
   <div class="wrap">
@@ -357,8 +358,9 @@ footer .wrap {
     <h2>Our Total Impact</h2>
 
     <p class="lede">
-      Together, our volunteers and supporters are making
-      a meaningful difference in the lives of seniors.
+      The numbers tell part of our story, but every
+      number represents a meaningful connection,
+      thoughtful gesture, or act of kindness.
     </p>
 
     <div class="stats">
@@ -403,36 +405,44 @@ footer .wrap {
   </div>
 </section>
 
+<!-- HOLIDAY DONATION DRIVE SLIDESHOW -->
+
 <section>
   <div class="wrap">
 
-    <h2>Gifts That Make a Difference</h2>
+    <h2>Holiday Giving in Action</h2>
 
     <p class="lede">
-      Each gift is an opportunity to brighten someone's
-      day and remind seniors that they are valued and
-      remembered. Take a look at some of the individual
-      gifts shared with our senior community.
+      Every donation represents an opportunity to bring
+      joy to a senior. Our Holiday Donation Drive brought
+      together thoughtful gifts, activities, and
+      meaningful items to share with seniors in our
+      community. Take a look at the impact of this
+      special initiative!
     </p>
 
     <div class="slideshow">
 
-      <img id="giftImage"
-           class="slide-image"
-           src="community-moment-01.webp"
-           alt="Gift distributed to seniors">
+      <img
+        id="giftImage"
+        class="slide-image"
+        src="community-moment-01.webp"
+        alt="Items collected through the Holiday Donation Drive">
 
       <p id="giftCaption" class="slide-caption">
-        Gifts shared with seniors in our community
+        Holiday Donation Drive
       </p>
 
       <div class="slide-controls">
-        <button type="button" onclick="changeSlide('gift',-1)">
+
+        <button type="button" onclick="changeSlide(-1)">
           Previous
         </button>
-        <button type="button" onclick="changeSlide('gift',1)">
+
+        <button type="button" onclick="changeSlide(1)">
           Next
         </button>
+
       </div>
 
       <p id="giftCount" class="slide-caption" aria-live="polite">
@@ -444,61 +454,29 @@ footer .wrap {
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-
-    <h2>Our Events in Action</h2>
-
-    <p class="lede">
-      From donation drives to community visits, these
-      moments show the connections and kindness made
-      possible by our volunteers.
-    </p>
-
-    <div class="slideshow">
-
-      <img id="eventImage"
-           class="slide-image"
-           src="community-moment-01.webp"
-           alt="Students Supporting Seniors community event">
-
-      <p id="eventCaption" class="slide-caption">
-        Students Supporting Seniors in action
-      </p>
-
-      <div class="slide-controls">
-        <button type="button" onclick="changeSlide('event',-1)">
-          Previous
-        </button>
-        <button type="button" onclick="changeSlide('event',1)">
-          Next
-        </button>
-      </div>
-
-      <p id="eventCount" class="slide-caption" aria-live="polite">
-        1 of 6
-      </p>
-
-    </div>
-
-  </div>
-</section>
+<!-- THANK YOU -->
 
 <section>
   <div class="wrap">
-    <div class="way">
+
+    <div class="thank-you">
+
       <h2>Thank You for Making This Possible!</h2>
+
       <p>
         Our impact would not be possible without the
         students, families, donors, volunteers, and
         community partners who make this work meaningful.
-        Thank you for helping us create connections
-        that matter.
+        Every contribution helps remind seniors that
+        they are valued, appreciated, and never forgotten.
       </p>
+
       <a class="btn" href="index.html#companion">
         Get Involved
       </a>
+
     </div>
+
   </div>
 </section>
 
@@ -506,6 +484,7 @@ footer .wrap {
 
 <footer>
   <div class="wrap">
+
     <span>
       Students Supporting Seniors is an initiative of
       A Better Tomorrow Montgomery County / JDR Community Initiatives.
@@ -517,86 +496,62 @@ footer .wrap {
         info@studentssupportingseniors.org
       </a>
     </span>
+
   </div>
 </footer>
 
+<!-- SLIDESHOW FUNCTIONALITY -->
+
 <script>
+
 const giftSlides = [
   {
     image: "community-moment-01.webp",
-    caption: "Gifts shared with seniors in our community"
+    caption: "Holiday Donation Drive"
   },
   {
     image: "community-moment-02.webp",
-    caption: "Thoughtful gifts for senior residents"
+    caption: "Thoughtful gifts collected for seniors"
   },
   {
     image: "community-moment-03.webp",
-    caption: "Small gestures that make a difference"
+    caption: "Activities and games for senior residents"
   },
   {
     image: "community-moment-04.webp",
-    caption: "Bringing smiles through individual gifts"
+    caption: "Sharing kindness through donations"
   },
   {
     image: "community-moment-05.webp",
-    caption: "Sharing kindness with our senior community"
+    caption: "Making the holidays special for seniors"
   },
   {
     image: "community-moment-06.webp",
-    caption: "Making meaningful connections through giving"
-  }
-];
-
-const eventSlides = [
-  {
-    image: "community-moment-01.webp",
-    caption: "Students Supporting Seniors in action"
-  },
-  {
-    image: "community-moment-02.webp",
-    caption: "Community outreach and kindness"
-  },
-  {
-    image: "community-moment-03.webp",
-    caption: "Making a difference together"
-  },
-  {
-    image: "community-moment-04.webp",
-    caption: "Connecting with our senior community"
-  },
-  {
-    image: "community-moment-05.webp",
-    caption: "Volunteers sharing their time"
-  },
-  {
-    image: "community-moment-06.webp",
-    caption: "Creating moments that matter"
+    caption: "Community members making a difference"
   }
 ];
 
 let giftIndex = 0;
-let eventIndex = 0;
 
-function changeSlide(type, direction) {
-  const isGift = type === "gift";
-  const slides = isGift ? giftSlides : eventSlides;
+function changeSlide(direction) {
 
-  if (isGift) {
-    giftIndex = (giftIndex + direction + slides.length) % slides.length;
-  } else {
-    eventIndex = (eventIndex + direction + slides.length) % slides.length;
-  }
+  giftIndex =
+    (giftIndex + direction + giftSlides.length)
+    % giftSlides.length;
 
-  const index = isGift ? giftIndex : eventIndex;
-  const prefix = isGift ? "gift" : "event";
-  const slide = slides[index];
+  const currentSlide = giftSlides[giftIndex];
 
-  document.getElementById(prefix + "Image").src = slide.image;
-  document.getElementById(prefix + "Caption").textContent = slide.caption;
-  document.getElementById(prefix + "Count").textContent =
-    (index + 1) + " of " + slides.length;
+  document.getElementById("giftImage").src =
+    currentSlide.image;
+
+  document.getElementById("giftCaption").textContent =
+    currentSlide.caption;
+
+  document.getElementById("giftCount").textContent =
+    (giftIndex + 1) + " of " + giftSlides.length;
+
 }
+
 </script>
 
 </body>
