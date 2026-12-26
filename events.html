@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Upcoming Events | Students Supporting Seniors</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#FFFCF3;
+  --surface:#FFFFFF;
+  --ink:#1E2160;
+  --muted:#4A4F7A;
+  --teal:#2D63F0;
+  --sun:#FFC83D;
+  --c1:#FFD3E3;
+  --c2:#FFE9A0;
+  --c3:#CFE5FF;
+  --c4:#CFF2D6;
+  --line:#E3E6F5;
+  --head:"Bricolage Grotesque", sans-serif;
+  --body:"Atkinson Hyperlegible", sans-serif;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:1.125rem/1.65 var(--body);
+}
+
+h1,h2,h3 {
+  font-family:var(--head);
+  line-height:1.1;
+}
+
+a { color:inherit; }
+
+.wrap {
+  max-width:1080px;
+  margin:0 auto;
+  padding:0 1.25rem;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:1rem;
+  padding:.8rem 0;
+}
+
+.logo {
+  font-family:var(--head);
+  font-weight:800;
+  text-decoration:none;
+  font-size:1.1rem;
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+
+.logo img {
+  width:42px;
+  height:42px;
+  object-fit:contain;
+}
+
+nav ul {
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.1rem;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+nav a {
+  text-decoration:none;
+  font-weight:700;
+}
+
+nav a:hover {
+  text-decoration:underline;
+}
+
+nav a[aria-current="page"] {
+  text-decoration:underline;
+  text-decoration-thickness:3px;
+  text-decoration-color:var(--sun);
+  text-underline-offset:6px;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--teal);
+  color:white;
+  text-decoration:none;
+  padding:.8rem 1.4rem;
+  border-radius:999px;
+  font-weight:700;
+}
+
+.pagehead {
+  padding:4rem 0 2rem;
+}
+
+.pagehead h1 {
+  font-size:clamp(2.5rem,7vw,4.2rem);
+  margin:0;
+}
+
+.lede {
+  color:var(--muted);
+  font-size:1.2rem;
+  max-width:650px;
+}
+
+section {
+  padding:2rem 0 4rem;
+}
+
+.ways {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1.2rem;
+}
+
+.way {
+  padding:1.7rem;
+  border-radius:20px;
+  border:2px solid var(--line);
+  background:var(--surface);
+}
+
+.way:nth-child(1) {
+  background:var(--c1);
+  border-color:var(--c1);
+}
+
+.way:nth-child(2) {
+  background:var(--c2);
+  border-color:var(--c2);
+}
+
+.way:nth-child(3) {
+  background:var(--c3);
+  border-color:var(--c3);
+}
+
+.way:nth-child(4) {
+  background:var(--c4);
+  border-color:var(--c4);
+}
+
+.way h2,.way h3 {
+  margin-top:0;
+}
+
+.way p {
+  color:var(--muted);
+}
+
+.list {
+  padding-left:1.4rem;
+}
+
+.list li {
+  margin-bottom:.5rem;
+}
+
+footer {
+  padding:2.5rem 0;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:1rem;
+}
+
+footer .wrap {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:1rem;
+}
+
+@media(max-width:720px) {
+  nav {
+    width:100%;
+    order:3;
+  }
+
+  nav ul {
+    overflow-x:auto;
+    white-space:nowrap;
+  }
+
+  .ways {
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+
+    <a class="logo" href="index.html#home">
+      <img src="Screenshot%202026-12-07%2010.24.12%20AM.png"
+           alt="Students Supporting Seniors logo">
+      Students Supporting Seniors
+    </a>
+
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="events.html" aria-current="page">Upcoming Events</a></li>
+        <li><a href="index.html#support">Who we support</a></li>
+        <li><a href="index.html#companion">Get involved</a></li>
+        <li><a href="index.html#safety">Safety &amp; FAQ</a></li>
+        <li><a href="index.html#chapters">Chapters &amp; partners</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn" href="index.html#donate">Donate</a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="pagehead">
+  <div class="wrap">
+    <h1>Upcoming Events</h1>
+    <p class="lede">
+      Stay up to date with upcoming opportunities to connect,
+      serve, and make a difference in the lives of seniors.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+
+    <h2>What's Coming Up</h2>
+
+    <p class="lede">
+      We're always looking for new ways to bring students
+      and seniors together. Check back for upcoming
+      volunteer opportunities, community events, and
+      kindness projects!
+    </p>
+
+    <div class="ways">
+
+      <div class="way">
+        <h3>Volunteer Opportunities</h3>
+        <p>
+          Join Students Supporting Seniors for opportunities
+          to build meaningful friendships and make a
+          difference in the lives of older adults.
+        </p>
+      </div>
+
+      <div class="way">
+        <h3>Community Outreach</h3>
+        <p>
+          Participate in donation drives, community
+          projects, and activities that bring joy to
+          seniors in our area.
+        </p>
+      </div>
+
+      <div class="way">
+        <h3>School &amp; Chapter Events</h3>
+        <p>
+          Help grow Students Supporting Seniors by
+          participating in school chapter activities
+          and leadership opportunities.
+        </p>
+      </div>
+
+      <div class="way">
+        <h3>Kindness Projects</h3>
+        <p>
+          Get involved in special projects that remind
+          seniors they are valued, appreciated,
+          and never forgotten.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+
+    <h2>Past Events</h2>
+
+    <div class="way">
+      <h3>Holiday Donation Drive</h3>
+
+      <p>
+        Students Supporting Seniors collected donations
+        to distribute to local senior homes during
+        the holiday season.
+      </p>
+
+      <h3>Items Collected</h3>
+
+      <ul class="list">
+        <li>Calendars</li>
+        <li>Games</li>
+        <li>Crossword puzzles</li>
+        <li>Holiday items</li>
+      </ul>
+
+      <p><strong>Donation deadline: December 18, 2026</strong></p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Want to Get Involved?</h2>
+
+    <p class="lede">
+      Every student can make a difference.
+      Join us in building connections and
+      creating a stronger community.
+    </p>
+
+    <a class="btn" href="index.html#companion">
+      Become a Volunteer
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>
+      Students Supporting Seniors is an initiative of
+      A Better Tomorrow Montgomery County / JDR Community Initiatives.
+    </span>
+
+    <span>
+      Contact:
+      <a href="mailto:info@studentssupportingseniors.org">
+        info@studentssupportingseniors.org
+      </a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
